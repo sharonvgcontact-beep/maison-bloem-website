@@ -9,7 +9,7 @@ import { locations } from "@/content/locations";
 
 export const metadata: Metadata = {
   title: "Locations",
-  description: "Find Maison Bloem — opening in London in 2026.",
+  description: "Find Maison Bloem — opening in London in 2027.",
 };
 
 export default function LocationsPage() {

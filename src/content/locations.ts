@@ -12,7 +12,7 @@ export const locations: Location[] = [
     city: "London",
     country: "United Kingdom",
     status: "opening",
-    statusLabel: "Opening 2026",
+    statusLabel: "Opening 2027",
     detail: "Our first home. Address and neighbourhood details coming soon.",
     hours: "Mon–Sun · 9am – 8pm",
   },

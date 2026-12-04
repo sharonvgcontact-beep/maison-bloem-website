@@ -10,7 +10,7 @@ export const brand = {
 
   launchCity: "London",
   launchCountry: "United Kingdom",
-  launchYear: "2026",
+  launchYear: "2027",
 
   emails: {
     general: "hello@maisonbloem.com",

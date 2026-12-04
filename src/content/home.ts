@@ -1,6 +1,6 @@
 export const homeContent = {
   hero: {
-    eyebrow: "Opening 2026 · London",
+    eyebrow: "Opening 2027 · London",
     title: "Maison Bloem",
     subtitle:
       "Where sweetness meets soul. Born in Brussels, imagined for the world.",
